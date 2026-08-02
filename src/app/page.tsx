@@ -5,6 +5,7 @@ import { Hero } from "@/components/Hero";
 import { Projects } from "@/components/Projects";
 import { Books } from "@/components/Books";
 import { Experience } from "@/components/Experience";
+import { Writing } from "@/components/Writing";
 import { Contact } from "@/components/Contact";
 
 export default function Home() {
@@ -13,6 +14,7 @@ export default function Home() {
     <Projects key="projects" />,
     <Experience key="experience" />,
     <Books key="books" />,
+    <Writing key="writing" />,
     <Contact key="contact" />,
   ];
 

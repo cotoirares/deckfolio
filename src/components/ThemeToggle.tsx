@@ -33,6 +33,7 @@ export function ThemeToggle() {
   return (
     <>
       <motion.button
+        data-chrome
         onClick={toggleTheme}
         className="fixed bottom-8 right-8 z-50 w-12 h-12 rounded-full bg-zinc-800 shadow-xl flex items-center justify-center border border-zinc-700 transition-colors hover:scale-105 active:scale-95"
         whileTap={{ scale: 0.9 }}

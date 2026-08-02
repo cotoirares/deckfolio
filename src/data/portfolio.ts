@@ -73,8 +73,14 @@ export const portfolioData = {
   experience: [
     {
       company: "NI (National Instruments)",
+      role: "Software Engineer",
+      period: "Aug 2026 - Present",
+      description: "",
+    },
+    {
+      company: "NI (National Instruments)",
       role: "Software Engineer Intern",
-      period: "2025 - present",
+      period: "Feb 2025 - Aug 2026",
       description: "contributing to scalable web solutions for data loading, visualization, and analytics capabilities for the semiconductor manufacturing industry.",
     },
     {
