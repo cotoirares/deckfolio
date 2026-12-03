@@ -21,6 +21,13 @@ export const portfolioData = {
   ],
   projects: [
     {
+      title: "ctr.ro",
+      category: "web development - next.js & tailwindcss",
+      description: "the official website of the Romanian Youth Council",
+      image: "/globe.svg",
+      link: "https://ctr.ro",
+    },
+    {
       title: "consiliulelevilor.ro",
       category: "web development - wordpress custom theme",
       description: "developed the official website of the Romanian National Students' Council",
@@ -47,13 +54,6 @@ export const portfolioData = {
       description: "a mobile app for recognising skin diseases using machine learning",
       image: "/globe.svg",
       link: "https://github.com/cotoirares/Skeen",
-    },
-    {
-      title: "ctr.ro - coming soon",
-      category: "web development - next.js & tailwindcss",
-      description: "the official website of the Romanian Youth Council",
-      image: "/globe.svg",
-      link: "#",
     }
   ],
   books: [
